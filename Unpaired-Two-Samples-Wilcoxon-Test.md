@@ -1,9 +1,9 @@
  ## Unpaired Two-Samples Wilcoxon Test
- ### Find significant Domians using wilcox.test
+ ### Find significant Domains using wilcox.test
 ### Hypothesis:
-#### Null hypothesis: There will be no statistically significant differences on Suseptibel and Resistance group by number of mutations in domains.
+#### Null hypothesis: There will be no statistically significant differences between Suseptibel and Resistance group by the number of mutations in domains.
 
-#### Alternative hypothesis: There will be statistically significant differences on Suseptibel and Resistance group by number of mutations in domains.
+#### Alternative hypothesis: There will be statistically significant differences between Suseptibel and Resistance group by the number of mutations in domains
  ```R
 #--------------------------------------------#
 #------------wilcox.test
@@ -20,5 +20,5 @@ length(which(p.adj.wilcox<0.0000000005))
 sig.index.wilcox<- which(p.adj.wilcox<0.0000000005)
 significat.domians.wilcox<- domains[,sig.index.wilcox]
  ```
- ##### This test find 2126 domians that have significant differences on Suseptibel and Resistance group by number of mutations in domains (adjusted p-value 0.005)
- ##### This test find 1346 domians that have significant differences on Suseptibel and Resistance group by number of mutations in domains (adjusted p-value 0.0000000005)
+ ##### This test find 2126 domians that have significant differences on Suseptibel and Resistance group by number of mutations in domains (adjusted p-value 0.0000000005)
+ ##### This test finds 1346 domains that have significant differences on Suseptibel and Resistance group by number of mutations in domains (adjusted p-value 0.0000000005)
