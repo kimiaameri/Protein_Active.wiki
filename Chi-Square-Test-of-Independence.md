@@ -28,4 +28,4 @@ length(which(p.adj.chitest<=0.000000000000000000005))
 chi.sig.index<- which(p.adj.chitest<0.000000000000000000005)
 significat.domians.chitest<- domains[,chi.sig.index]
 ```
-##### This test find 1299 domains that have significant association between number of mutations in domains for Susceptible and Resistance group(adjusted p-value 0.000000000000000000005).
+##### This test finds 1299 domains that have a significant association between the number of mutations in domains in Susceptible and Resistance group(adjusted p-value 0.000000000000000000005).
