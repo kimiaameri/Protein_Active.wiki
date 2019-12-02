@@ -1,6 +1,6 @@
 ## Chi-Square Test of Independence
  ### Find significant Domains between Groups using the chi-square test
- #### Use Chi-Square test to determine if there is a significant relationship between mutations in domains for Suseptial and Resistance group of isolates
+ #### Use Chi-Square test to determine if there is a significant relationship between mutations in domains for Suseptibel and Resistance group of isolates
 ### Hypothesis:
 #### Null hypothesis: Assumes that there is no association between the number of mutations in domains for Suseptibel and Resistance group.
 
