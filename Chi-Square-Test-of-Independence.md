@@ -2,9 +2,9 @@
  ### Find significant Domains between Groups using the chi-square test
  #### Use Chi-Square test to determine if there is a significant relationship between mutations in domains for Suseptibel and Resistance group of isolates
 ### Hypothesis:
-#### Null hypothesis: Assumes that there is no association between the number of mutations in domains for Suseptibel and Resistance group.
+#### Null hypothesis: There is no association between the number of mutations in Suseptibel and Resistance group with respect to the domain X and remaining domains.
 
-#### Alternative hypothesis: Assumes that there is an association between the number of mutations in domains for Suseptibel and Resistance group.
+#### Alternative hypothesis: There is an association between the number of mutations in Suseptibel and Resistance group with respect to the domain X and remaining domains.
 ##### The contingency table is:
  |   Domain X    |All other domains |
  | ------------- | -------------|
