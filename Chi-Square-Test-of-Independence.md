@@ -1,15 +1,15 @@
 ## Chi-Square Test of Independence
- ### Find significant Domians between Gropus using chi-squre test
- #### Use Chi-Square test to determine if there is a significant relationship between mutations in domians for Suseptial and Resistance group of isolates
+ ### Find significant Domains between Groups using the chi-square test
+ #### Use Chi-Square test to determine if there is a significant relationship between mutations in domains for Suseptial and Resistance group of isolates
 ### Hypothesis:
-#### Null hypothesis: Assumes that there is no association between number of mutations in domains for Suseptibel and Resistance group.
+#### Null hypothesis: Assumes that there is no association between the number of mutations in domains for Suseptibel and Resistance group.
 
-#### Alternative hypothesis: Assumes that there is an association between number of mutations in domains for Suseptibel and Resistance group.
+#### Alternative hypothesis: Assumes that there is an association between the number of mutations in domains for Suseptibel and Resistance group.
 ##### The contingency table is:
  |   Domain X    |All other domains |
  | ------------- | -------------|
-| # of mutations of domain x in Suseptible group  | # of mutations for all other domians in Suseptible group  |
-| # of mutations of domain x in Resistance group  |# of mutations for all other domians in Suseptible group |
+| # of mutations of domain x in Susceptible group  | # of mutations for all other domains in Susceptible group  |
+| # of mutations of domain x in Resistance group  |# of mutations for all other domains in Susceptible group |
  ```R
 r.x<- colSums(r.group)
 s.x<- colSums(s.group)
