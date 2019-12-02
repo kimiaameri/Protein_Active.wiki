@@ -1,9 +1,9 @@
  ## Unpaired Two-Samples Wilcoxon Test
  ### Find significant Domains using wilcox.test
 ### Hypothesis:
-#### Null hypothesis: There will be no statistically significant differences between Suseptibel and Resistance group by the number of mutations in domains.
+#### Null hypothesis: The populations from which susceptible and resistance samples were randomly selected have the same distribution.
 
-#### Alternative hypothesis: There will be statistically significant differences between Suseptibel and Resistance group by the number of mutations in domains
+#### Alternative hypothesis: The populations from which susceptible and resistance samples were randomly selected do not have the same distribution.
  ```R
 #--------------------------------------------#
 #------------wilcox.test
