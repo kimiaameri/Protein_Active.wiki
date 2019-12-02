@@ -1,3 +1,4 @@
+```R
 l.domain<- read.csv("./Inputs/mergewithlable.csv", header = TRUE)
 listdata<- l.domain[,1]
 rownames(l.domain)<- listdata
@@ -15,3 +16,4 @@ suseptible.group<- domains[which(domains$lable == "Susceptible-gentamicin"),]
 Resistant.group<- domains[which(domains$lable == "Resistant-gentamicin"),]
 s.group<- suseptible.group[,-ncol(suseptible.group)]
 r.group<- Resistant.group[,-ncol(Resistant.group)]
+```
