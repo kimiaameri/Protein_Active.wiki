@@ -8,8 +8,8 @@
 ##### The contingency table is:
  |   Domain X    |All other mutations |
  | ------------- | -------------|
-| # of mutations of domain x in Susceptible group  | # all other mutations in Susceptible group  |
-| # of mutations of domain x in Resistance group  |# all other mutations in Susceptible group |
+| # of mutations inside domain x in Susceptible group  | # all other mutations in Susceptible group  |
+| # of mutations inside domain x in Resistance group  |# all other mutations in Susceptible group |
  ```R
 r.x<- colSums(r.group)
 s.x<- colSums(s.group)
