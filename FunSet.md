@@ -18,7 +18,7 @@ wget ftp://ftp.ebi.ac.uk/pub/databases/GO/goa/UNIPROT/
 python2.7 ./extractAnnotations.py goa_uniprot_all.gaf P IEA,ND,RCA symbol output
 ```
 3. background.txt
-#### Mapping ids from GOA with uniprot
+#### Mapping ids from GOA with uniprot for _Staphylococcus aureus_
 ```R
 Rscript GOUtil.R
 ```
