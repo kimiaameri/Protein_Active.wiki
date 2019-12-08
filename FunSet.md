@@ -13,9 +13,9 @@ python ./buildEdgeList.py go.obo biological_process edgeList.txt
 ```batch
 wget ftp://ftp.ebi.ac.uk/pub/databases/GO/goa/UNIPROT/
 ```
-2. output.txt
+2. ann.txt
 ```python
-python2.7 ./extractAnnotations.py goa_uniprot_all.gaf P IEA,ND,RCA symbol output
+python2.7 ./extractAnnotations.py goa_uniprot_all.gaf P IEA,ND,RCA symbol ann
 ```
 3. background.txt
 #### Mapping ids from GOA with uniprot for _Staphylococcus aureus_
