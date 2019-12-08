@@ -6,10 +6,10 @@
 
 #### Alternative hypothesis: There is an association between the number of mutations in Suseptibel and Resistance group for each domain.
 ##### The contingency table is:
- |   Domain X    |All other domains |
+ |   Domain X    |All other mutations |
  | ------------- | -------------|
-| # of mutations of domain x in Susceptible group  | # of mutations for all other domains in Susceptible group  |
-| # of mutations of domain x in Resistance group  |# of mutations for all other domains in Susceptible group |
+| # of mutations of domain x in Susceptible group  | # all other mutations in Susceptible group  |
+| # of mutations of domain x in Resistance group  |# all other mutations in Susceptible group |
  ```R
 r.x<- colSums(r.group)
 s.x<- colSums(s.group)
