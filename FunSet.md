@@ -19,8 +19,10 @@ python2.7 ./extractAnnotations.py goa_uniprot_all.gaf P IEA,ND,RCA symbol output
 ```
 3. background.txt
 #### Mapping ids from GOA with uniprot for _Staphylococcus aureus_
+#### [GOUtil](https://github.com/kimiaameri/Protein_Active/blob/master/Source/GOUtil.R)
 ```R
 Rscript GOUtil.R
 ```
 4. target.txt
 #### This file contain GOA ids for genes that considered significant based on Chi-Square test 
+#### [Chi-Squared test](https://github.com/kimiaameri/Protein_Active/blob/master/Source/chi_test.R)
